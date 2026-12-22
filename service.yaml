@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: fastapi-service
+
+spec:
+  type: ClusterIP # default service type, provisions single stable internal IP address, valid only in the cluster
+
+  selector:
+    app: fastapi # that's how it knows which app to direct traffic to, behind: Endpoint Slices architecture
+
+  ports:
+    - port: 80 # this is on my Mac
+      targetPort: 8000 # this is in the app, in the pod (to talk to the fast api application)
+      protocol: TCP

@@ -1,0 +1,20 @@
+[project]
+name = "fastapi-kubernetes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ewa.barczykowska", email = "ewa.barczykowska@t-mobile.cz" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+fastapi-kubernetes = "fastapi_kubernetes:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
